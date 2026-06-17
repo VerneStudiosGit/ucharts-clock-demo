@@ -45,7 +45,7 @@ access** for the `public.*` pattern and allow-list the client's origin
 | `BEACON_PUBLIC_KEY`   | —                                | Project public key (`pk_live_…`)         |
 | `BEACON_JWT_SECRET`   | —                                | Signs publish tokens (keep secret)       |
 | `BEACON_CHANNEL`      | `public.clock.ny`                | Channel to publish on                    |
-| `BEACON_URL`          | `wss://beacon.cloud.unbroker.app`| Gateway endpoint                         |
+| `BEACON_URL`          | `wss://beacon.unbroker.cloud`    | Gateway endpoint                         |
 | `PUBLISH_INTERVAL_MS` | `1000`                           | Tick interval                            |
 
 ## Deploy (Unbroker Cloud)
