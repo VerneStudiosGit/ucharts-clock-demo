@@ -1,4 +1,4 @@
-# uChartsClockDemo
+# ucharts-clock-demo
 
 Tiny Node.js publisher that sends the **current New York time** (and US market
 open/closed status) to an [Unbroker Beacon](https://unbroker.cloud/docs/beacon)
@@ -41,8 +41,18 @@ access** for the `public.*` pattern and allow-list the client's origin
 
 | Env var               | Default                          | Purpose                                  |
 | --------------------- | -------------------------------- | ---------------------------------------- |
+| `ACTIVE`              | `1`                              | `1` publishes; `0` stays idle (off switch) |
 | `BEACON_PUBLIC_KEY`   | —                                | Project public key (`pk_live_…`)         |
 | `BEACON_JWT_SECRET`   | —                                | Signs publish tokens (keep secret)       |
 | `BEACON_CHANNEL`      | `public.clock.ny`                | Channel to publish on                    |
 | `BEACON_URL`          | `wss://beacon.cloud.unbroker.app`| Gateway endpoint                         |
 | `PUBLISH_INTERVAL_MS` | `1000`                           | Tick interval                            |
+
+## Deploy (Unbroker Cloud)
+
+It's a **worker** (no HTTP port — it only opens an outbound WebSocket).
+
+- **Build command:** `npm ci`
+- **Start command:** `npm start`
+
+Set `ACTIVE=0` and redeploy to pause; set `ACTIVE=1` and redeploy to resume.
