@@ -9,7 +9,7 @@ const {
   BEACON_PUBLIC_KEY,
   BEACON_JWT_SECRET,
   BEACON_CHANNEL = "public.clock.ny",
-  BEACON_URL = "wss://beacon.cloud.unbroker.app",
+  BEACON_URL = "wss://beacon.unbroker.cloud",
   PUBLISH_INTERVAL_MS = "1000",
 } = process.env;
 
